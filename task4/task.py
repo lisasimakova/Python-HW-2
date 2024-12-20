@@ -1,7 +1,7 @@
 import numpy as np
 
 
-def gcd_euclid_vectorized(pairs):
+def mod_seq_many(pairs):
     assert pairs.shape[1] == 2
     assert pairs.dtype == np.uint64
 

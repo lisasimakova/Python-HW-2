@@ -1,7 +1,7 @@
 import numpy as np
 
 
-def generalized_broadcast_add(arr1, arr2):
+def extended_bcast_add(arr1, arr2):
     ndim_arr1 = arr1.ndim
     ndim_arr2 = arr2.ndim
 
