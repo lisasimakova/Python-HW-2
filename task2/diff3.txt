@@ -1,0 +1,17 @@
+1,10c1,5
+< True True
+< True True
+< True True
+< True True
+< True True
+< True True
+< True True
+< True True
+< True True
+< True True
+---
+> Traceback (most recent call last):
+>   File "/Users/s-reznick/work/courses/python-hse/hw03/repos/numpy-lisasimakova/task2/test3.py", line 12, in <module>
+>     print(vv1.shape == (2,), np.all(vv1 == np.array([v1, v2])),)
+>           ^^^^^^^^^
+> AttributeError: 'str' object has no attribute 'shape'
