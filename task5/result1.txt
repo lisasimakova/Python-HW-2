@@ -1,0 +1,15 @@
+/Users/s-reznick/work/courses/python-hse/hw03/repos/numpy-lisasimakova/task5/task.py:25: RuntimeWarning: divide by zero encountered in remainder
+  if np.any(np.maximum(shape1, shape2) % np.minimum(shape1, shape2) != 0):
+/Users/s-reznick/work/courses/python-hse/hw03/repos/numpy-lisasimakova/task5/task.py:33: RuntimeWarning: invalid value encountered in divide
+  np.array(result_shape) /
+/Users/s-reznick/work/courses/python-hse/hw03/repos/numpy-lisasimakova/task5/task.py:34: RuntimeWarning: invalid value encountered in cast
+  np.array(shape1)).astype(int))
+/Users/s-reznick/work/courses/python-hse/hw03/repos/numpy-lisasimakova/task5/task.py:38: RuntimeWarning: invalid value encountered in divide
+  np.array(result_shape) /
+/Users/s-reznick/work/courses/python-hse/hw03/repos/numpy-lisasimakova/task5/task.py:39: RuntimeWarning: invalid value encountered in cast
+  np.array(shape2)).astype(int))
+/Users/s-reznick/work/courses/python-hse/hw03/repos/numpy-lisasimakova/task5/task.py:33: RuntimeWarning: divide by zero encountered in divide
+  np.array(result_shape) /
+/Users/s-reznick/work/courses/python-hse/hw03/repos/numpy-lisasimakova/task5/task.py:38: RuntimeWarning: divide by zero encountered in divide
+  np.array(result_shape) /
+done
