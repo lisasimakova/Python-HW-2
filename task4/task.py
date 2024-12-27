@@ -13,4 +13,5 @@ def mod_seq_many(pairs):
         a[n], b[n] = b[n], a[n] % b[n]
         n = b != 0
 
-    return ' '.join(map(str, a))
+    return a
+
