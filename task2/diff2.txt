@@ -1,0 +1,22 @@
+1,10c1,10
+< True True
+< True True
+< True True
+< True True
+< True True
+< True True
+< True True
+< True True
+< True True
+< True True
+---
+> False True
+> False True
+> False True
+> False True
+> False True
+> False True
+> False True
+> False True
+> False True
+> False True

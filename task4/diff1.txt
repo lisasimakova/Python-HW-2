@@ -1,0 +1,8 @@
+1c1,5
+< True
+---
+> Traceback (most recent call last):
+>   File "/Users/s-reznick/work/courses/python-hse/hw03/repos/numpy-lisasimakova/task4/test1.py", line 27, in <module>
+>     print(result.shape == (0,))
+>           ^^^^^^^^^^^^
+> AttributeError: 'str' object has no attribute 'shape'
