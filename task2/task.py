@@ -50,4 +50,6 @@ def mod_seq_multi(seed, coefs, pos, divider):
 
     result = result[:, -1].flatten()
 
-    return ' '.join(map(str, result))
+    return result
+
+
