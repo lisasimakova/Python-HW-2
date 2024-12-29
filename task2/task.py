@@ -47,7 +47,7 @@ def mod_seq_multi(seed, coefs, pos, divider):
     # Возвращаем последний элемент для каждой последовательности
     if result.ndim == 1:
         if len(a) == 2:
-            return np.array([result[-1]])
+            return np.array([result[-1]]) #Исправила ошибку
         return result[-1]
 
     result = result[:, -1].flatten()

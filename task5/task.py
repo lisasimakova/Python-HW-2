@@ -4,7 +4,10 @@ import numpy as np
 def extended_bcast_add(arr1, arr2):
     ndim_arr1 = arr1.ndim
     ndim_arr2 = arr2.ndim
-
+    if not arr1.size:
+        return arr2
+    if not arr2.size:
+        return arr1
     if ndim_arr1 != ndim_arr2:
         if ndim_arr2 > ndim_arr1:
 
