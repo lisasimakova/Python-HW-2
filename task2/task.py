@@ -17,6 +17,7 @@ def mat_pow_mod(M, power, divider):
 
 
 def mod_seq_multi(seed, coefs, pos, divider):
+    a = seed.shape
     seed = seed.reshape(-1, seed.shape[seed.ndim - 1])
     coefs = coefs.reshape(-1, seed.shape[seed.ndim - 1])
     size = coefs.shape[1]
@@ -45,11 +46,10 @@ def mod_seq_multi(seed, coefs, pos, divider):
 
     # Возвращаем последний элемент для каждой последовательности
     if result.ndim == 1:
-
+        if len(a) == 2:
+            return np.array([result[-1]])
         return result[-1]
 
     result = result[:, -1].flatten()
 
     return result
-
-
